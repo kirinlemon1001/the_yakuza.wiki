@@ -1,4 +1,4 @@
-#### Attack Deck Organization Sample
+# Attack Deck Organization Sample
 ①In Attack deck, you should set these characters.  
 　A. the character that restrains the enemy on starting.  
 　B. the character that remove enemy's plus effets.  
@@ -28,11 +28,9 @@ So, you should make them  inherit(継承) a stronger character.
 
 [<img src="https://raw.githubusercontent.com/wiki/kirinlemon1001/the_yakuza/image/deck/invincible.png" width="50%">](image/deck/invincible.png)  
   
-#### How to switch to auto/manual play
-How to switch to auto/manual play
-NEW!2022-07-09 16:32:39
+---
 
-テーマ：game system
+# How to switch to auto/manual play
 Switching to manual operation, you can use your Battle Skill and Heat Action at your own leisure.  
 However, normal attacks will continue to be automatic.  
 
