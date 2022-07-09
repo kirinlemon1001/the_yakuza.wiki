@@ -1,1 +1,1 @@
-Welcome to the the_yakuza wiki!
+[image/deck/attack_deck_city_dwellers.png](image/deck/attack_deck_city_dwellers.png)
