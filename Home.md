@@ -9,15 +9,15 @@
   
 ↓city dweller attribute attack deck ver.  
  
-[city dweller attribute attack deck ver.](image/deck/attack_deck_city_dwellers.png)  
+[<img src="https://raw.githubusercontent.com/wiki/kirinlemon1001/the_yakuza/image/deck/attack_deck_city_dwellers.png" width="50%">](image/deck/attack_deck_city_dwellers.png)  
 
 ↓boss attribute attack deck ver.  
 
-[boss attribute attack deck ver.](image/deck/attack_deck_boss.png)  
+[<img src="https://raw.githubusercontent.com/wiki/kirinlemon1001/the_yakuza/image/deck/attack_deck_boss.png" width="50%">](image/deck/attack_deck_boss.png)  
 
 If you don’t have KSR Arai, you can set one of characters instead as below.  
 
-[restrainers](image/deck/restrainers.png)  
+[<img src="https://raw.githubusercontent.com/wiki/kirinlemon1001/the_yakuza/image/deck/restrainers.png" width="50%">](image/deck/restrainers.png)  
 
 If you don’t have any characters that restrain enemies at opening, you should set character that make all allies  
  invincible at opening like as below.  
@@ -26,7 +26,7 @@ If you don’t have any characters that restrain enemies at opening, you should 
 There characters are not strong as they are.  
 So, you should make them  inherit(継承) a stronger character.  
 
-[invincible](image/deck/invincible.png)  
+[<img src="https://raw.githubusercontent.com/wiki/kirinlemon1001/the_yakuza/image/deck/invincible.png" width="50%">](image/deck/invincible.png)  
   
 #### How to switch to auto/manual play
 How to switch to auto/manual play
@@ -36,9 +36,9 @@ NEW!2022-07-09 16:32:39
 Switching to manual operation, you can use your Battle Skill and Heat Action at your own leisure.  
 However, normal attacks will continue to be automatic.  
 
-[auto mode](image/system/20220709_auto.jpg)
+[<img src="https://raw.githubusercontent.com/wiki/kirinlemon1001/the_yakuza/image/system/20220709_auto.jpg" width="50%">](image/system/20220709_auto.jpg)
 
 How to switch: touch the button in the red frame below.  
 
-[manual mode](image/system/20220709_manual.jpg)
+[<img src="https://raw.githubusercontent.com/wiki/kirinlemon1001/the_yakuza/image/system/20220709_manual.jpg" width="50%">](image/system/20220709_manual.jpg)
 
